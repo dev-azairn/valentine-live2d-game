@@ -1,0 +1,4 @@
+repository "live2d-valentines-day-game/live2d-valentines-day-game@18967665210839@cloud"
+  path "/"
+    br "/main"
+    co "/main"
